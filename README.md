@@ -26,6 +26,14 @@ Reusing Updated Player Health from Act 4
 Updated Obstacles and Player Control
 
 
+Activity 10 Cube Sphere and Pyramind
+CubeMesh
+PyramindMesh
+SphereMesh
+
+Using Wireframe and they rotate
+Cool assignment!
+
 
 
 Video Drive Links: https://drive.google.com/drive/folders/1pnfYU3GmvTcQBZoeGNfRPOmFZp9Sza_2?usp=drive_link
